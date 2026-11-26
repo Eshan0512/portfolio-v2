@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# Developer Portfolio — V2
+
+A modern, responsive personal portfolio showcasing my professional experience, technical skills, education and personal projects.
+
+Built with Next.js, TypeScript and Tailwind CSS, with a focus on reusable components, responsive design, maintainability and user experience.
+
+## Features
+
+- Responsive design across mobile, tablet and desktop devices
+- Light and dark themes with system preference detection
+- Smooth scrolling and interactive navigation
+- Scroll-triggered animations
+- Reusable, data-driven project cards
+- Interactive project screenshot lightbox
+- Downloadable résumé
+- Professional contact and social media links
+- SEO metadata and custom favicon
+- Programmatically generated Open Graph image
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React framework and application architecture |
+| React | Component-based user interface |
+| TypeScript | Type safety and maintainability |
+| Tailwind CSS | Responsive styling |
+| Motion | Animations and transitions |
+| next-themes | Light and dark theme management |
+| Lucide React | Interface icons |
+| React Icons | Social media icons |
+| Git & GitHub | Version control |
+
+## Project Structure
+
+```text
+portfolio-v2/
+├── public/
+│   ├── images/
+│   │   └── projects/
+│   └── resume.pdf
+├── src/
+│   ├── app/
+│   │   ├── globals.css
+│   │   ├── icon.svg
+│   │   ├── layout.tsx
+│   │   ├── opengraph-image.tsx
+│   │   └── page.tsx
+│   ├── components/
+│   │   ├── Navbar.tsx
+│   │   ├── Hero.tsx
+│   │   ├── About.tsx
+│   │   ├── Experience.tsx
+│   │   ├── Skills.tsx
+│   │   ├── Projects.tsx
+│   │   ├── ProjectCard.tsx
+│   │   ├── Contact.tsx
+│   │   ├── Footer.tsx
+│   │   ├── ThemeProvider.tsx
+│   │   └── ThemeToggle.tsx
+│   └── data/
+│       └── projects.ts
+├── package.json
+└── README.md
+```
 
 ## Getting Started
 
-First, run the development server:
+Clone the repository:
+
+```bash
+git clone https://github.com/Eshan0512/portfolio-v2.git
+cd portfolio-v2
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## Code Quality
 
-To learn more about Next.js, take a look at the following resources:
+Run ESLint:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx eslint .
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The application has been tested across multiple viewport sizes and successfully validated using ESLint, TypeScript and the Next.js production build.
 
-## Deploy on Vercel
+## Architecture
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The application follows a modular, component-based architecture with separation of concerns between project data, presentation components and page composition.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Project information is maintained independently in a typed data source, allowing new projects to be added without modifying the underlying presentation logic.
+
+## Previous Version
+
+This portfolio is a complete redesign of my original portfolio, which was developed using HTML, CSS and JavaScript.
+
+## Author
+
+**Eshan Raikar**
+
+Computer Science graduate with interests in software development, IT systems, application support, automation and artificial intelligence.
+
+[GitHub](https://github.com/Eshan0512)
